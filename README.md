@@ -1,13 +1,15 @@
 # Zion AI Ticket Sentinel
 
-AI monitoring and triage of inbound support tickets with priority and SLA routing. Part of the Zion Tech Group App Network.
+Practise prioritizing an open ticket and calculating time left for a first response. Routing stays with the service team. Part of the Zion Tech Group App Network.
 
 **Live app:** https://ziontechgroup.com/zion-ai-ticket-sentinel/
 
 ## About
-Zion AI Ticket Sentinel is a free, browser-based tool from the [Zion App Network](https://ziontechgroup.com/apps/) (400+ open-source AI & IT ops apps). Category: **SLA, Incidents & SRE**.
+Zion AI Ticket Sentinel is a free, browser-based tool from the [Zion App Network](https://ziontechgroup.com/apps/). Category: **SLA, Incidents & SRE**.
 
 ## Related apps in the network
+- [Generate sample tickets](https://ziontechgroup.com/synthetic-data-lab/)
+- [Review an AI pilot](https://ziontechgroup.com/ai-compliance-auditor/)
 - [Maintenance Ticket Triage](https://ziontechgroup.com/maintenance-ticket-triage/) — AI classification and prioritization ([repo](https://github.com/Zion-support/maintenance-ticket-triage))
 - [Zion AI Help Desk](https://help-desk.ziontechgroup.com) — AI help desk platform ([repo](https://github.com/Zion-support/zion-ai-help-desk))
 - [Agent SLA Monitor](https://ziontechgroup.com/agent-sla-monitor/) — SLA monitoring for agent operations ([repo](https://github.com/Zion-support/agent-sla-monitor))
@@ -21,7 +23,7 @@ Zion AI Ticket Sentinel is a free, browser-based tool from the [Zion App Network
 ## Links
 - 🌐 Homepage: https://ziontechgroup.com/
 - 🗂️ Full directory: https://ziontechgroup.com/apps/ · [GitHub catalog](https://github.com/Zion-support/zion-support.github.io/tree/main/apps)
-- 💼 Services: https://ziontechgroup.com/services/ · Discovery $99: https://ziontechgroup.com/discovery/
+- 💼 Services: https://ziontechgroup.com/services/ · [Free online Discovery](https://ziontechgroup.com/en/discovery/#dq)
 
 ---
 Zion Tech Group · Middletown, DE · kleber@ziontechgroup.com

@@ -1,4 +1,5 @@
 // Run from the repository root with node tests/triage.cjs.
+const { test } = require("node:test");
 const assert = require('node:assert/strict');
 const { readFileSync } = require('node:fs');
 const vm = require('node:vm');
@@ -35,4 +36,13 @@ for (const [lang, [review, left, due, over, urgent, assign]] of Object.entries(e
     assert.equal(output.length, 0);
   }
   console.log(lang, '5 cases passed');
+}
+
+for (const path of ['', 'pt/', 'es/', 'fr/', 'de/']) {
+  test('Direct links to companion support tools ' + (path || 'en'), () => {
+    const page = readFileSync(path + 'index.html', 'utf8');
+    for (const app of ['synthetic-data-lab', 'ai-compliance-auditor', 'agent-sla-monitor', 'incident-comms-writer']) {
+      assert.ok(page.includes('href="https://ziontechgroup.com/' + app + '/' + path + '"'));
+    }
+  });
 }
