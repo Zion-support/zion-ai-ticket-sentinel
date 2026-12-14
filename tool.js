@@ -9,7 +9,8 @@ const field = name => form.elements.namedItem(name);
 const number = name => field(name).valueAsNumber;
 const selected = name => field(name).selectedOptions[0].textContent;
 const minutes = new Intl.NumberFormat(document.documentElement.lang);
-const words = JSON.parse(document.getElementById('words').textContent);
+const labels = JSON.parse(document.getElementById('words').textContent);
+const [remaining, due, exceeded, immediate, review, assign, note, example] = labels.slice(11);
 function show(title, detail) {
   const box = document.createElement('section');
   const heading = document.createElement('h3');
@@ -27,9 +28,10 @@ form.addEventListener('submit', event => {
   const left = number('target') - number('elapsed');
   const site = field('impact').selectedIndex === 2;
   const blocked = field('workaround').selectedIndex === 1;
-  const level = left <= 0 || (site && blocked) ? 13 : site || blocked || field('impact').selectedIndex === 1 ? 14 : 15;
-  const clock = left === 0 ? words[11] : (left > 0 ? words[10] : words[12]) + ' · ' + minutes.format(Math.abs(left)) + ' min';
-  show(words[level], clock + '\n' + words[1] + ' · ' + selected('impact') + '\n' + words[5] + ' ' + selected('workaround'));
-  show(words[17], words[16]);
+  const needsReview = site || blocked || field('impact').selectedIndex === 1;
+  const level = left <= 0 || (site && blocked) ? immediate : (needsReview ? review : assign);
+  const clock = left === 0 ? due : (left > 0 ? remaining : exceeded) + ' · ' + minutes.format(Math.abs(left)) + ' min';
+  show(level, clock + '\n' + labels[1] + ' · ' + selected('impact') + '\n' + labels[5] + ' ' + selected('workaround'));
+  show(example, note);
   result.focus();
 });
