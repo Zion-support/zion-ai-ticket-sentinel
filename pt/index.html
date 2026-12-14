@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zion AI Ticket Sentinel · Triagem de chamados | Zion Tech Group</title>
+<meta name="description" content="Revise um chamado aberto antes de encaminhá-lo. Use o prazo de resposta do contrato e conte apenas os minutos válidos para o SLA.">
+<link rel="canonical" href="https://ziontechgroup.com/zion-ai-ticket-sentinel/pt/">
+<link rel="alternate" hreflang="en" href="https://ziontechgroup.com/zion-ai-ticket-sentinel/">
+<link rel="alternate" hreflang="pt-BR" href="https://ziontechgroup.com/zion-ai-ticket-sentinel/pt/">
+<link rel="alternate" hreflang="es" href="https://ziontechgroup.com/zion-ai-ticket-sentinel/es/">
+<link rel="alternate" hreflang="fr" href="https://ziontechgroup.com/zion-ai-ticket-sentinel/fr/">
+<link rel="alternate" hreflang="de" href="https://ziontechgroup.com/zion-ai-ticket-sentinel/de/">
+<link rel="alternate" hreflang="x-default" href="https://ziontechgroup.com/zion-ai-ticket-sentinel/">
+<link rel="stylesheet" href="../tool.css"><script defer src="../tool.js"></script>
+</head><body>
+<a class="skip" href="#triage">Ir para a ferramenta</a>
+<header><a href="https://ziontechgroup.com/pt/">Zion Tech Group</a><nav aria-label="Português"><a href="https://ziontechgroup.com/zion-ai-ticket-sentinel/" hreflang="en" lang="en">English</a> <a href="https://ziontechgroup.com/zion-ai-ticket-sentinel/pt/" hreflang="pt-BR" lang="pt-BR" aria-current="page">Português</a> <a href="https://ziontechgroup.com/zion-ai-ticket-sentinel/es/" hreflang="es" lang="es">Español</a> <a href="https://ziontechgroup.com/zion-ai-ticket-sentinel/fr/" hreflang="fr" lang="fr">Français</a> <a href="https://ziontechgroup.com/zion-ai-ticket-sentinel/de/" hreflang="de" lang="de">Deutsch</a></nav></header>
+<main>
+<p class="kicker">Central de atendimento / Zion AI Ticket Sentinel</p>
+<h1>Triagem de chamados</h1>
+<p>Revise um chamado aberto antes de encaminhá-lo. Use o prazo de resposta do contrato e conte apenas os minutos válidos para o SLA.</p>
+<form method="dialog" id="triage" autocomplete="off" tabindex="-1">
+<noscript>Ative o JavaScript para usar a ferramenta.</noscript>
+<div class="fields">
+<label>Impacto<select name="impact"><option>Uma pessoa</option><option selected>Várias pessoas</option><option>Toda a unidade</option></select></label>
+<label>Há uma alternativa de trabalho?<select name="workaround"><option>Sim</option><option selected>Não</option></select></label>
+<label>Prazo de resposta em minutos<input name="target" type="number" min="0" max="100000000" step="1" value="30" required></label>
+<label>Minutos decorridos<input name="elapsed" type="number" min="0" max="100000000" step="1" value="25" required></label>
+</div>
+<p class="note">Use os valores do exemplo ou substitua pelos seus. As alterações ficam nesta aba. Trocar de idioma restaura o exemplo.</p>
+<button type="submit">Avaliar chamado</button>
+<div id="out" class="result" role="status" aria-live="polite" tabindex="-1"></div>
+</form>
+
+<h2>Ferramentas relacionadas</h2>
+<nav class="tools" aria-label="Ferramentas relacionadas"><a href="https://ziontechgroup.com/agent-sla-monitor/?lang=pt">Conferir prazos de SLA</a>
+<a href="https://ziontechgroup.com/incident-comms-writer/?lang=pt">Redigir um comunicado de incidente</a>
+<a href="https://ziontechgroup.com/pt/apps-network/">Outros apps da Zion</a></nav>
+<p>Use o Discovery online gratuito para revisar como a equipe registra prazos, exceções e próximos passos.</p>
+<nav><a href="https://ziontechgroup.com/pt/discovery/#dq">Discovery online gratuito</a> <a href="https://ziontechgroup.com/pt/apps/">Catálogo de apps</a> <a href="https://ziontechgroup.com/en/plans/">Planos e preços (inglês)</a></nav>
+<details><summary>Outros apps da Zion</summary><nav><a href="https://ziontechgroup.com/tools/">Tools</a>
+<a href="https://ziontechgroup.com/maintenance-ticket-triage/">Maintenance Ticket Triage</a>
+<a href="https://ziontechgroup.com/zion-ai-help-desk/">Zion AI Help Desk</a>
+<a href="https://ziontechgroup.com/sla-breach-predictor/">SLA Breach Predictor</a>
+<a href="https://ziontechgroup.com/zion-ai-incident-responder/">Zion AI Incident Responder</a></nav></details>
+</main>
+<footer>© 2026 Zion Tech Group <a href="https://github.com/Zion-support/zion-ai-ticket-sentinel">Código-fonte</a></footer>
+<script type="application/json" id="words">["Revise um chamado aberto antes de encaminhá-lo. Use o prazo de resposta do contrato e conte apenas os minutos válidos para o SLA.", "Impacto", "Uma pessoa", "Várias pessoas", "Toda a unidade", "Há uma alternativa de trabalho?", "Sim", "Não", "Prazo de resposta em minutos", "Minutos decorridos", "Avaliar chamado", "Tempo restante", "O prazo vence agora", "Prazo excedido em", "Solicite avaliação imediata", "Peça uma revisão à liderança da equipe", "Defina um responsável e acompanhe o prazo", "O exemplo considera impacto, alternativa e prazo. Confira o procedimento de escalonamento acordado. Nenhum chamado é enviado ou transferido.", "Exemplo"]</script>
+</body></html>

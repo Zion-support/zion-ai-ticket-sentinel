@@ -1,1 +1,48 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Zion AI Ticket Sentinel — Zion Tech Group</title><meta name="description" content="Classify, prioritize and route support tickets with AI — SLA-aligned."><style>body{font-family:-apple-system,Segoe UI,Roboto,sans-serif;margin:0;color:#0f172a;background:#f8fafc}header{background:linear-gradient(135deg,#0b1b3a,#14306b);color:#fff;padding:56px 24px;text-align:center}nav a{color:#93c5fd;margin:0 8px;text-decoration:none;font-weight:600}section{max-width:960px;margin:0 auto;padding:36px 24px}.cta{display:inline-block;background:#22c55e;color:#052e16;padding:12px 28px;border-radius:8px;font-weight:700;text-decoration:none}a{color:#2563eb}footer{background:#0b1b3a;color:#94a3b8;text-align:center;padding:24px}footer a{color:#93c5fd}</style></head><body><header><h1>Zion AI Ticket Sentinel</h1><p>Classify, prioritize and route support tickets with AI — SLA-aligned.</p><nav><a href="https://ziontechgroup.com/">Home</a><a href="https://ziontechgroup.com/apps/">App Network</a><a href="https://ziontechgroup.com/tools/">Tools</a><a href="https://github.com/Zion-support/zion-ai-ticket-sentinel">GitHub</a></nav><a class="cta" href="https://ziontechgroup.com/apps/">Explore 690+ Apps</a></header><section><h2>About</h2><p>Classify, prioritize and route support tickets with AI — SLA-aligned. Part of the <a href="https://ziontechgroup.com/apps/">Zion Tech Group AI App Network</a>.</p><h2>Related apps</h2><ul><li><a href="https://ziontechgroup.com/maintenance-ticket-triage/">Maintenance Ticket Triage</a></li><li><a href="https://ziontechgroup.com/zion-ai-help-desk/">Zion AI Help Desk</a></li><li><a href="https://ziontechgroup.com/sla-breach-predictor/">SLA Breach Predictor</a></li><li><a href="https://ziontechgroup.com/zion-ai-incident-responder/">Zion AI Incident Responder</a></li></ul></section><footer><p><a href="https://ziontechgroup.com">Zion Tech Group</a> · <a href="https://ziontechgroup.com/apps/">App Network</a> · <a href="https://github.com/Zion-support/zion-ai-ticket-sentinel">Source</a></p></footer></body></html>
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zion AI Ticket Sentinel · Ticket triage | Zion Tech Group</title>
+<meta name="description" content="Review one open ticket before assigning it. Use the response target from the contract and count only minutes that apply to the SLA.">
+<link rel="canonical" href="https://ziontechgroup.com/zion-ai-ticket-sentinel/">
+<link rel="alternate" hreflang="en" href="https://ziontechgroup.com/zion-ai-ticket-sentinel/">
+<link rel="alternate" hreflang="pt-BR" href="https://ziontechgroup.com/zion-ai-ticket-sentinel/pt/">
+<link rel="alternate" hreflang="es" href="https://ziontechgroup.com/zion-ai-ticket-sentinel/es/">
+<link rel="alternate" hreflang="fr" href="https://ziontechgroup.com/zion-ai-ticket-sentinel/fr/">
+<link rel="alternate" hreflang="de" href="https://ziontechgroup.com/zion-ai-ticket-sentinel/de/">
+<link rel="alternate" hreflang="x-default" href="https://ziontechgroup.com/zion-ai-ticket-sentinel/">
+<link rel="stylesheet" href="./tool.css"><script defer src="./tool.js"></script>
+</head><body>
+<a class="skip" href="#triage">Skip to the tool</a>
+<header><a href="https://ziontechgroup.com/en/">Zion Tech Group</a><nav aria-label="English"><a href="https://ziontechgroup.com/zion-ai-ticket-sentinel/" hreflang="en" lang="en" aria-current="page">English</a> <a href="https://ziontechgroup.com/zion-ai-ticket-sentinel/pt/" hreflang="pt-BR" lang="pt-BR">Português</a> <a href="https://ziontechgroup.com/zion-ai-ticket-sentinel/es/" hreflang="es" lang="es">Español</a> <a href="https://ziontechgroup.com/zion-ai-ticket-sentinel/fr/" hreflang="fr" lang="fr">Français</a> <a href="https://ziontechgroup.com/zion-ai-ticket-sentinel/de/" hreflang="de" lang="de">Deutsch</a></nav></header>
+<main>
+<p class="kicker">Service desk / Zion AI Ticket Sentinel</p>
+<h1>Ticket triage</h1>
+<p>Review one open ticket before assigning it. Use the response target from the contract and count only minutes that apply to the SLA.</p>
+<form method="dialog" id="triage" autocomplete="off" tabindex="-1">
+<noscript>Enable JavaScript to run this tool.</noscript>
+<div class="fields">
+<label>Impact<select name="impact"><option>One person</option><option selected>Several people</option><option>Entire site</option></select></label>
+<label>Workaround available?<select name="workaround"><option>Yes</option><option selected>No</option></select></label>
+<label>Response target in minutes<input name="target" type="number" min="0" max="100000000" step="1" value="30" required></label>
+<label>Elapsed minutes<input name="elapsed" type="number" min="0" max="100000000" step="1" value="25" required></label>
+</div>
+<p class="note">Use the sample values or replace them. Changes stay in this tab. Switching languages restores the example.</p>
+<button type="submit">Review ticket</button>
+<div id="out" class="result" role="status" aria-live="polite" tabindex="-1"></div>
+</form>
+
+<h2>Related tools</h2>
+<nav class="tools" aria-label="Related tools"><a href="https://ziontechgroup.com/agent-sla-monitor/">Check service targets</a>
+<a href="https://ziontechgroup.com/incident-comms-writer/">Draft an incident update</a>
+<a href="https://ziontechgroup.com/apps-network/">Other Zion apps</a></nav>
+<p>Start with free online Discovery to review how your team records response times, exceptions and next steps.</p>
+<nav><a href="https://ziontechgroup.com/en/discovery/#dq">Free online Discovery</a> <a href="https://ziontechgroup.com/apps/">App directory</a> <a href="https://ziontechgroup.com/en/plans/">Plans and pricing (English)</a></nav>
+<details><summary>Other Zion apps</summary><nav><a href="https://ziontechgroup.com/tools/">Tools</a>
+<a href="https://ziontechgroup.com/maintenance-ticket-triage/">Maintenance Ticket Triage</a>
+<a href="https://ziontechgroup.com/zion-ai-help-desk/">Zion AI Help Desk</a>
+<a href="https://ziontechgroup.com/sla-breach-predictor/">SLA Breach Predictor</a>
+<a href="https://ziontechgroup.com/zion-ai-incident-responder/">Zion AI Incident Responder</a></nav></details>
+</main>
+<footer>© 2026 Zion Tech Group <a href="https://github.com/Zion-support/zion-ai-ticket-sentinel">Source code</a></footer>
+<script type="application/json" id="words">["Review one open ticket before assigning it. Use the response target from the contract and count only minutes that apply to the SLA.", "Impact", "One person", "Several people", "Entire site", "Workaround available?", "Yes", "No", "Response target in minutes", "Elapsed minutes", "Review ticket", "Time remaining", "Due now", "Target exceeded by", "Escalate for immediate review", "Ask the team lead to review", "Assign an owner and track the deadline", "This example uses impact, workaround and timing. Check the agreed escalation procedure. No ticket is sent or reassigned.", "Example"]</script>
+</body></html>
