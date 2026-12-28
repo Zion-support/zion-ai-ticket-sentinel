@@ -1,6 +1,6 @@
 # Zion AI Ticket Sentinel
 
-Practise prioritizing an open ticket and calculating time left for a first response. Routing stays with the service team. Part of the Zion Tech Group App Network.
+Practise prioritizing an open ticket and calculating time left for a first response. Routing stays with the service team. Initial selections are fictional assumptions, not verified ticket facts. Confirm scope, workaround and contractual service clock before relying on a recommendation. A confirmed 0-minute target is due now at 0 elapsed and exceeded by 1 minute at 1 elapsed; zero must not stand for unknown. No automatic dispatch or breach finding. Part of the Zion Tech Group App Network.
 
 **Live app:** https://ziontechgroup.com/zion-ai-ticket-sentinel/
 
@@ -27,3 +27,7 @@ Zion AI Ticket Sentinel is a free, browser-based tool from the [Zion App Network
 
 ---
 Zion Tech Group · Middletown, DE · kleber@ziontechgroup.com
+
+## Confirm scope before choosing inputs
+
+[en](https://ziontechgroup.com/ticket-triage-ai/#triage-example) · [pt-BR](https://ziontechgroup.com/ticket-triage-ai/index-pt-br.html#triage-example) · [es](https://ziontechgroup.com/ticket-triage-ai/index-es.html#triage-example) · [fr](https://ziontechgroup.com/ticket-triage-ai/index-fr.html#triage-example) · [de](https://ziontechgroup.com/ticket-triage-ai/index-de.html#triage-example). The separate read-only example does not receive input values.
