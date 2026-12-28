@@ -21,15 +21,17 @@
 <form method="dialog" id="triage" autocomplete="off" tabindex="-1">
 <noscript>Ative o JavaScript para usar a ferramenta.</noscript>
 <div class="fields">
-<label>Impacto<select name="impact"><option>Uma pessoa</option><option selected>Várias pessoas</option><option>Toda a unidade</option></select></label>
-<label>Há uma alternativa de trabalho?<select name="workaround"><option>Sim</option><option selected>Não</option></select></label>
-<label>Prazo de resposta em minutos<input name="target" type="number" min="0" max="100000000" step="1" value="30" required></label>
+<label>Impacto<select name="impact" aria-describedby="triage-assumptions"><option>Uma pessoa</option><option selected>Várias pessoas</option><option>Toda a unidade</option></select></label>
+<label>Há uma alternativa de trabalho?<select name="workaround" aria-describedby="triage-assumptions"><option>Sim</option><option selected>Não</option></select></label>
+<label>Prazo de resposta em minutos<input name="target" aria-describedby="triage-assumptions" type="number" min="0" max="100000000" step="1" value="30" required></label>
 <label>Minutos decorridos<input name="elapsed" type="number" min="0" max="100000000" step="1" value="25" required></label>
 </div>
 <p class="note">Use os valores do exemplo ou substitua pelos seus. As alterações ficam nesta aba. Trocar de idioma restaura o exemplo.</p>
+<p id="triage-assumptions">O impacto e a alternativa selecionados são valores fictícios iniciais, não fatos verificados. Se o escopo ou a alternativa forem desconhecidos, confirme-os com o responsável de suporte antes de usar uma recomendação. Com prazo fictício confirmado de 0 minutos para resposta, 0 decorridos significa vencimento agora e 1 decorrido significa prazo excedido em 1 minuto, mesmo para uma pessoa com alternativa. Zero não substitui um prazo contratual desconhecido. A sugestão de avaliação não comprova violação nem autoriza despacho.</p>
 <button type="submit">Avaliar chamado</button>
 <div id="out" class="result" role="status" aria-live="polite" tabindex="-1"></div>
 </form>
+<p><a id="scope-evidence-link" href="https://ziontechgroup.com/ticket-triage-ai/index-pt-br.html#triage-example" lang="pt-BR" hreflang="pt-BR">Consulte o exemplo fictício de escopo não confirmado</a>.</p>
 
 <h2>Ferramentas relacionadas</h2>
 <nav class="tools" aria-label="Ferramentas relacionadas"><a href="https://ziontechgroup.com/agent-sla-monitor/pt/">Conferir prazos de SLA</a>
