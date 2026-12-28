@@ -21,15 +21,17 @@
 <form method="dialog" id="triage" autocomplete="off" tabindex="-1">
 <noscript>Activez JavaScript pour utiliser cet outil.</noscript>
 <div class="fields">
-<label>Impact<select name="impact"><option>Une personne</option><option selected>Plusieurs personnes</option><option>Tout le site</option></select></label>
-<label>Solution de contournement disponible ?<select name="workaround"><option>Oui</option><option selected>Non</option></select></label>
-<label>Délai de réponse en minutes<input name="target" type="number" min="0" max="100000000" step="1" value="30" required></label>
+<label>Impact<select name="impact" aria-describedby="triage-assumptions"><option>Une personne</option><option selected>Plusieurs personnes</option><option>Tout le site</option></select></label>
+<label>Solution de contournement disponible ?<select name="workaround" aria-describedby="triage-assumptions"><option>Oui</option><option selected>Non</option></select></label>
+<label>Délai de réponse en minutes<input name="target" aria-describedby="triage-assumptions" type="number" min="0" max="100000000" step="1" value="30" required></label>
 <label>Minutes écoulées<input name="elapsed" type="number" min="0" max="100000000" step="1" value="25" required></label>
 </div>
 <p class="note">Utilisez les valeurs proposées ou saisissez les vôtres. Les modifications restent dans cet onglet. Changer de langue rétablit l’exemple.</p>
+<p id="triage-assumptions">L’impact et la solution de contournement sélectionnés sont des valeurs fictives initiales, pas des faits vérifiés. Si le périmètre ou la solution de contournement sont inconnus, confirmez-les avec le responsable du support avant d’utiliser une recommandation. Avec un délai de réponse fictif confirmé de 0 minute, 0 minute écoulée signifie échéance atteinte et 1 minute écoulée signifie un dépassement de 1 minute, même pour une personne disposant d’une solution de contournement. Zéro ne représente pas un délai contractuel inconnu. La suggestion d’examen ne prouve pas un manquement et n’autorise pas une intervention.</p>
 <button type="submit">Évaluer la demande</button>
 <div id="out" class="result" role="status" aria-live="polite" tabindex="-1"></div>
 </form>
+<p><a id="scope-evidence-link" href="https://ziontechgroup.com/ticket-triage-ai/index-fr.html#triage-example" lang="fr" hreflang="fr">Consultez l’exemple fictif de périmètre non confirmé</a>.</p>
 
 <h2>Outils associés</h2>
 <nav class="tools" aria-label="Outils associés"><a href="https://ziontechgroup.com/agent-sla-monitor/fr/">Vérifier les délais du SLA</a>

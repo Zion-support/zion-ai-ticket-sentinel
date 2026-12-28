@@ -21,15 +21,17 @@
 <form method="dialog" id="triage" autocomplete="off" tabindex="-1">
 <noscript>Aktivieren Sie JavaScript, um das Werkzeug zu nutzen.</noscript>
 <div class="fields">
-<label>Auswirkung<select name="impact"><option>Eine Person</option><option selected>Mehrere Personen</option><option>Gesamter Standort</option></select></label>
-<label>Gibt es eine Zwischenlösung?<select name="workaround"><option>Ja</option><option selected>Nein</option></select></label>
-<label>Antwortfrist in Minuten<input name="target" type="number" min="0" max="100000000" step="1" value="30" required></label>
+<label>Auswirkung<select name="impact" aria-describedby="triage-assumptions"><option>Eine Person</option><option selected>Mehrere Personen</option><option>Gesamter Standort</option></select></label>
+<label>Gibt es eine Zwischenlösung?<select name="workaround" aria-describedby="triage-assumptions"><option>Ja</option><option selected>Nein</option></select></label>
+<label>Antwortfrist in Minuten<input name="target" aria-describedby="triage-assumptions" type="number" min="0" max="100000000" step="1" value="30" required></label>
 <label>Vergangene Minuten<input name="elapsed" type="number" min="0" max="100000000" step="1" value="25" required></label>
 </div>
 <p class="note">Nutzen Sie die Beispielwerte oder geben Sie eigene Werte ein. Änderungen bleiben in diesem Tab. Beim Sprachwechsel werden die Beispielwerte wiederhergestellt.</p>
+<p id="triage-assumptions">Die ausgewählten Auswirkungen und die Zwischenlösung sind fiktive Standardwerte, keine geprüften Tatsachen. Sind Umfang oder Zwischenlösung unbekannt, bestätigen Sie diese mit der Supportkoordination vor Nutzung einer Empfehlung. Bei einer fiktiv bestätigten Antwortfrist von 0 Minuten bedeutet 0 verstrichene Minuten, dass die Frist jetzt erreicht ist, und 1 verstrichene Minute eine Überschreitung um 1 Minute, auch bei einer Person mit Zwischenlösung. Null ist kein Platzhalter für eine unbekannte vertragliche Frist. Der Prüfvorschlag belegt keine Vertragsverletzung und erteilt keine Einsatzfreigabe.</p>
 <button type="submit">Anfrage prüfen</button>
 <div id="out" class="result" role="status" aria-live="polite" tabindex="-1"></div>
 </form>
+<p><a id="scope-evidence-link" href="https://ziontechgroup.com/ticket-triage-ai/index-de.html#triage-example" lang="de" hreflang="de">Das fiktive Beispiel zum unbestätigten Ticketumfang ansehen</a>.</p>
 
 <h2>Weitere Werkzeuge</h2>
 <nav class="tools" aria-label="Weitere Werkzeuge"><a href="https://ziontechgroup.com/agent-sla-monitor/de/">SLA-Fristen prüfen</a>

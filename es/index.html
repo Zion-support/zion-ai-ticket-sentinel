@@ -21,15 +21,17 @@
 <form method="dialog" id="triage" autocomplete="off" tabindex="-1">
 <noscript>Activa JavaScript para usar la herramienta.</noscript>
 <div class="fields">
-<label>Impacto<select name="impact"><option>Una persona</option><option selected>Varias personas</option><option>Toda la sede</option></select></label>
-<label>¿Hay una solución temporal?<select name="workaround"><option>Sí</option><option selected>No</option></select></label>
-<label>Plazo de respuesta en minutos<input name="target" type="number" min="0" max="100000000" step="1" value="30" required></label>
+<label>Impacto<select name="impact" aria-describedby="triage-assumptions"><option>Una persona</option><option selected>Varias personas</option><option>Toda la sede</option></select></label>
+<label>¿Hay una solución temporal?<select name="workaround" aria-describedby="triage-assumptions"><option>Sí</option><option selected>No</option></select></label>
+<label>Plazo de respuesta en minutos<input name="target" aria-describedby="triage-assumptions" type="number" min="0" max="100000000" step="1" value="30" required></label>
 <label>Minutos transcurridos<input name="elapsed" type="number" min="0" max="100000000" step="1" value="25" required></label>
 </div>
 <p class="note">Usa los valores de ejemplo o introduce los tuyos. Los cambios se quedan en esta pestaña. Al cambiar de idioma se restablece el ejemplo.</p>
+<p id="triage-assumptions">El impacto y la solución temporal seleccionados son valores ficticios iniciales, no hechos verificados. Si se desconoce el alcance o la solución temporal, confírmelos con el responsable de soporte antes de utilizar una recomendación. Con un plazo de respuesta ficticio confirmado de 0 minutos, 0 transcurridos significa vencimiento ahora y 1 transcurrido significa plazo superado en 1 minuto, incluso para una persona con solución temporal. Cero no sustituye un plazo contractual desconocido. La sugerencia de revisión no demuestra incumplimiento ni autoriza el envío de técnicos.</p>
 <button type="submit">Evaluar aviso</button>
 <div id="out" class="result" role="status" aria-live="polite" tabindex="-1"></div>
 </form>
+<p><a id="scope-evidence-link" href="https://ziontechgroup.com/ticket-triage-ai/index-es.html#triage-example" lang="es" hreflang="es">Consulte el ejemplo ficticio de alcance no confirmado</a>.</p>
 
 <h2>Herramientas relacionadas</h2>
 <nav class="tools" aria-label="Herramientas relacionadas"><a href="https://ziontechgroup.com/agent-sla-monitor/es/">Comprobar plazos del SLA</a>
